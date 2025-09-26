@@ -1,0 +1,14 @@
+C:\Proyectos\calculadoraimc\Calculadoraimc\bin\Debug\net8.0\CalculadoraIMC.exe
+C:\Proyectos\calculadoraimc\Calculadoraimc\bin\Debug\net8.0\CalculadoraIMC.deps.json
+C:\Proyectos\calculadoraimc\Calculadoraimc\bin\Debug\net8.0\CalculadoraIMC.runtimeconfig.json
+C:\Proyectos\calculadoraimc\Calculadoraimc\bin\Debug\net8.0\CalculadoraIMC.dll
+C:\Proyectos\calculadoraimc\Calculadoraimc\bin\Debug\net8.0\CalculadoraIMC.pdb
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\CalculadoraIMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\CalculadoraIMC.AssemblyInfoInputs.cache
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\CalculadoraIMC.AssemblyInfo.cs
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\CalculadoraIMC.csproj.CoreCompileInputs.cache
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\CalculadoraIMC.dll
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\refint\CalculadoraIMC.dll
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\CalculadoraIMC.pdb
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\CalculadoraIMC.genruntimeconfig.cache
+C:\Proyectos\calculadoraimc\Calculadoraimc\obj\Debug\net8.0\ref\CalculadoraIMC.dll
