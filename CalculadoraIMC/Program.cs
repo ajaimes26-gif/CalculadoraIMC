@@ -46,7 +46,12 @@ public class Persona
             string entrada = Console.ReadLine();
             if (double.TryParse(entrada.Replace(',', '.'), NumberStyles.Any, CultureInfo.InvariantCulture, out valor) && valor > 0)
                 return valor;
-            Console.WriteLine("Valor invalido. Intente usando punto o coma para decimales");
+            Console.WriteLine("Valor inválido. Intente de nuevo usando punto o coma para decimales.");
         }
+    }
+
+    public double CalcularIMC()
+    {
+        return Peso / (Altura * Altura);
     }
 }
